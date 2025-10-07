@@ -1,0 +1,16 @@
+{
+  "name": "k6-load-testing",
+  "version": "1.0.0",
+  "description": "K6 load testing suite for e-commerce platform",
+  "scripts": {
+    "test:homepage": "k6 run tests/scenarios/homepage-browse.js",
+    "test:homepage:report": "k6 run --out json=reports/results.json tests/scenarios/homepage-browse.js",
+    "clean:reports": "del /Q reports\\*.json reports\\*.html"
+  },
+  "keywords": ["k6", "load-testing", "performance", "testing"],
+  "author": "Load Testing Team",
+  "license": "MIT",
+  "dependencies": {
+    "k6-html-reporter": "^1.0.5"
+  }
+}
